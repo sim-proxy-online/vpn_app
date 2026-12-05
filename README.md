@@ -9,9 +9,8 @@
 
 <br/>
 
-[![Android](https://img.shields.io/badge/▼%20Android%20APK-3.0.24-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.70/Petrovich-3.0.24-106.apk)
-[![Windows TUN](https://img.shields.io/badge/▼%20Windows%20TUN-3.0.70-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.70/KvadratPetrovicha-TUN-Setup-3.0.70.exe)
-[![Windows Portable](https://img.shields.io/badge/▼%20Portable%20EXE-3.0.4-6c6c6c?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.4/KvadratPetrovicha-3.0.4-portable.exe)
+[![Android](https://img.shields.io/badge/▼%20Android%20APK-3.0.100-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/Petrovich-3.0.100-125.apk)
+[![Windows TUN](https://img.shields.io/badge/▼%20Windows%20TUN-3.0.100-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/KvadratPetrovicha-TUN-x64-Setup-3.0.100-safe.exe)
 
 <br/>
 
@@ -116,6 +115,11 @@ VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · WireGuard · REA
 
 ---
 
+## Что нового в 3.0.100
+
+- Ускорено обновление подписки при включённом VPN.
+- Проверены обновление APK поверх существующего приложения и работа Windows TUN после обновления.
+
 ## Что изменилось после v3.0.4
 
 - **Android 3.0.24, сборка 106** — новая главная и управление VPN из шторки, улучшения переподключения.
@@ -151,7 +155,7 @@ VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · WireGuard · REA
 ## Установка
 
 ### Android
-1. Скачайте [`Petrovich-3.0.24-106.apk`](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.70/Petrovich-3.0.24-106.apk)
+1. Скачайте [`Petrovich-3.0.100-125.apk`](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/Petrovich-3.0.100-125.apk)
 2. Откройте файл на устройстве → разрешите установку из неизвестных источников
 3. Добавьте подписку (ссылка / QR / буфер обмена) и нажмите на Петровича
 
@@ -160,8 +164,9 @@ VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · WireGuard · REA
 ### Windows
 | Вариант | Ссылка | Описание |
 |---|---|---|
-| Установщик | [KvadratPetrovicha-TUN-Setup-3.0.70.exe](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.70/KvadratPetrovicha-TUN-Setup-3.0.70.exe) | Для установки службы TUN нужны права администратора |
-| Portable (архив) | [KvadratPetrovicha-3.0.4-portable.exe](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.4/KvadratPetrovicha-3.0.4-portable.exe) | Запускается без установки |
+| Установщик TUN 3.0.100 | [KvadratPetrovicha-TUN-x64-Setup-3.0.100-safe.exe](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/KvadratPetrovicha-TUN-x64-Setup-3.0.100-safe.exe) | Для установки службы TUN нужны права администратора; сертификат самоподписанный |
+
+Старые установщики и portable-сборки доступны в [архиве релизов](https://github.com/sim-proxy-online/vpn_app/releases).
 
 > Требования: Windows 10+ x64
 

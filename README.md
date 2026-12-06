@@ -10,7 +10,7 @@
 <br/>
 
 [![Android](https://img.shields.io/badge/▼%20Android%20APK-3.0.100-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/Petrovich-3.0.100-125.apk)
-[![Windows TUN](https://img.shields.io/badge/▼%20Windows%20TUN-3.0.100-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/KvadratPetrovicha-TUN-x64-Setup-3.0.100-safe.exe)
+[![Windows TUN](https://img.shields.io/badge/▼%20Windows%20TUN-3.0.101-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.101/KvadratPetrovicha-TUN-x64-Setup-3.0.101-safe.exe)
 
 <br/>
 
@@ -115,6 +115,11 @@ VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · WireGuard · REA
 
 ---
 
+## Что нового в Windows 3.0.101
+
+- Исправлен конфликт клиента TUN-службы при одновременном запуске VPN и запросе списка активных приложений.
+- Занятый канал службы больше не приводит к завершению клиента работающего экземпляра.
+
 ## Что нового в 3.0.100
 
 - Ускорено обновление подписки при включённом VPN.
@@ -164,7 +169,7 @@ VLESS · VMess · Trojan · Shadowsocks · Hysteria2 · TUIC · WireGuard · REA
 ### Windows
 | Вариант | Ссылка | Описание |
 |---|---|---|
-| Установщик TUN 3.0.100 | [KvadratPetrovicha-TUN-x64-Setup-3.0.100-safe.exe](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.100/KvadratPetrovicha-TUN-x64-Setup-3.0.100-safe.exe) | Для установки службы TUN нужны права администратора; сертификат самоподписанный |
+| Установщик TUN 3.0.101 | [KvadratPetrovicha-TUN-x64-Setup-3.0.101-safe.exe](https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.101/KvadratPetrovicha-TUN-x64-Setup-3.0.101-safe.exe) | Для установки службы TUN нужны права администратора; сертификат самоподписанный |
 
 Старые установщики и portable-сборки доступны в [архиве релизов](https://github.com/sim-proxy-online/vpn_app/releases).
 

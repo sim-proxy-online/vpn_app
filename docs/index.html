@@ -62,10 +62,10 @@
       <h1>Квадрат <span>Петровича</span></h1>
       <p class="lead">Умный обход блокировок: приложение само подбирает режим, а Петрович в ушанке следит, чтобы связь была надёжной. Работает с подписками любых провайдеров.</p>
       <div class="cta">
-        <a class="btn btn-primary" data-asset="apk" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.102/Petrovich-3.0.103-Android.apk"><svg aria-hidden="true"><use href="#i-download"/></svg> Скачать для Android</a>
-        <a class="btn btn-ghost" data-asset="setup" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.102/KvadratPetrovicha-TUN-x64-Setup-3.0.102-safe.exe"><svg aria-hidden="true"><use href="#i-download"/></svg> Скачать для Windows</a>
+        <a class="btn btn-primary" data-asset="apk" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.104/Petrovich-3.0.104-Android.apk"><svg aria-hidden="true"><use href="#i-download"/></svg> Скачать для Android</a>
+        <a class="btn btn-ghost" data-asset="setup" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.104/KvadratPetrovicha-TUN-x64-Setup-3.0.104-safe.exe"><svg aria-hidden="true"><use href="#i-download"/></svg> Скачать для Windows</a>
       </div>
-      <p class="meta">Android <span data-version="apk">3.0.103</span> · Windows TUN <span data-version="setup">3.0.102</span> · Android 7+ · Windows 10+ · <a data-release href="https://github.com/sim-proxy-online/vpn_app/releases/latest">что нового</a></p>
+      <p class="meta">Android <span data-version="apk">3.0.104</span> · Windows TUN <span data-version="setup">3.0.104</span> · Android 7+ · Windows 10+ · <a data-release href="https://github.com/sim-proxy-online/vpn_app/releases/latest">что нового</a></p>
     </div>
     <div class="medal-box">
       <div class="medal">
@@ -89,7 +89,7 @@
       <div class="panel">
         <h3><svg aria-hidden="true"><use href="#i-phone"/></svg> Android</h3>
         <p>Android 7.0 и новее. Приложение само предложит обновиться, когда выйдет новая версия.</p>
-        <a class="btn btn-primary" data-asset="apk" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.102/Petrovich-3.0.103-Android.apk"><svg aria-hidden="true"><use href="#i-download"/></svg> Скачать APK <span class="size" data-size="apk">138 МБ</span></a>
+        <a class="btn btn-primary" data-asset="apk" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.104/Petrovich-3.0.104-Android.apk"><svg aria-hidden="true"><use href="#i-download"/></svg> Скачать APK <span class="size" data-size="apk">138 МБ</span></a>
         <ol>
           <li>Откройте скачанный файл на телефоне.</li>
           <li>Разрешите установку из этого источника: Android спросит один раз.</li>
@@ -100,7 +100,7 @@
       <div class="panel">
         <h3><svg aria-hidden="true"><use href="#i-monitor"/></svg> Windows</h3>
         <p>Windows 10 и новее, 64-бит. Для установки службы TUN нужны права администратора. Установщик обновляет приложение поверх прежней версии с сохранением профилей.</p>
-        <a class="btn btn-primary" data-asset="setup" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.102/KvadratPetrovicha-TUN-x64-Setup-3.0.102-safe.exe"><svg aria-hidden="true"><use href="#i-download"/></svg> Установщик TUN <span class="size" data-size="setup">264 МБ</span></a>
+        <a class="btn btn-primary" data-asset="setup" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.104/KvadratPetrovicha-TUN-x64-Setup-3.0.104-safe.exe"><svg aria-hidden="true"><use href="#i-download"/></svg> Установщик TUN <span class="size" data-size="setup">263 МБ</span></a>
         <a class="btn btn-ghost" data-asset="portable" href="https://github.com/sim-proxy-online/vpn_app/releases/download/v3.0.4/KvadratPetrovicha-3.0.4-portable.exe"><svg aria-hidden="true"><use href="#i-download"/></svg> Portable 3.0.4 (архив) <span class="size" data-size="portable">119 МБ</span></a>
         <p>Установщик подписан сертификатом Petrovich.Party с самоподписанным корнем. Windows может показать предупреждение о доверии к издателю.</p>
         <p class="dlcount dlcount--panel" data-dl="windows" hidden><svg class="dlcount__ico" width="22" height="22" aria-hidden="true"><use href="#i-download"/></svg><span class="dlcount__body"><b>—</b><span class="dlcount__label"></span></span></p>
@@ -206,7 +206,7 @@
 // Подставляет актуальную версию, ссылки и счётчики скачиваний из релизов GitHub;
 // без сети остаются значения из разметки (Android — 3.0.24, Windows TUN — 3.0.70).
 (function () {
-  var KEY = 'kp-latest-release-platforms-v3';
+  var KEY = 'kp-latest-release-platforms-v4';
   var STATS_KEY = 'kp-download-stats';
   var STATS_TTL = 6 * 60 * 60 * 1000; // 6 часов: счётчики меняются медленно, а лимит
                                        // GitHub API без токена — 60 запросов в час на IP.
@@ -325,7 +325,7 @@
 <script>
 // Подставляет актуальную версию и ссылки из последнего релиза GitHub.
 (function () {
-  var KEY = 'kp-latest-release-platforms-v3';
+  var KEY = 'kp-latest-release-platforms-v4';
   var BASE = 'https://github.com/sim-proxy-online/vpn_app/releases/download/';
   function mb(n) { return Math.round(n / 1048576) + ' МБ'; }
   function apply(r) {
